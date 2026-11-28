@@ -75,6 +75,10 @@ Full policy: [PRIVACY.md](PRIVACY.md).
 - In "Your own keys" mode, audio and transcripts go only to the providers you chose, under your own account.
 - Analytics are off unless you turn them on.
 
+## Support
+
+Mukhar is free, with no ads and no tracking. If it's useful to you, you can support its development on [GitHub Sponsors](https://github.com/sponsors/ukpratik). Starring the repo or telling a friend about it helps too.
+
 ## Licence
 
 [GPL-3.0](LICENSE). Fonts: Manrope, Fraunces and Noto Sans Devanagari, all under the SIL Open Font License (see `android/core/ui/fonts/`).
